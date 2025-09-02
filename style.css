@@ -30,16 +30,21 @@ body{
     font-size: 22px;
     color: white;
     cursor: pointer;
+    margin-top: 10px;
+    margin-left: 10px;
+    
 }
 nav ul{
     flex: 1;
     text-align: right;
+    margin-right: 5vw;
 }
 nav ul li{
     list-style: none;
     display: inline-block;
     margin: 0 20px;
     transition: 0.1s ease-out;
+    /* margin: 1vw; */
 }
 nav ul li:hover{
     border-bottom: 2px solid white;
@@ -50,14 +55,26 @@ nav ul li a{
     color: white;
     font-weight: bold;
 }
-img{
+/* img{
     width: 35px ;
     height: 35px;
     border-radius: 50%;
     cursor: pointer;
     margin-top: -7px;
     transition:  0.1s ease;
+} */
+ .top-right{
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-top: 8.5vw;
+    /* margin-right: 357px; */
+    margin-right: 23vw;
 }
+ 
 img:hover{
     border: 2px solid white;
 }
@@ -67,7 +84,7 @@ h3{
     font-style: italic;
     font-weight: 100;
     font-size: 18px;
-    letter-spacing: 1px;
+    letter-spacing: 1px;   
 }
 h1{
     color: white;
@@ -83,6 +100,15 @@ h1{
     -moz-background-clip: text;
    
 }
-.icons i{
+.icons {
     color: white;
+    margin-left: 42vw;
+     margin-top: 18vh;
+
+}
+ul li{
+    display: inline;
+    padding-right: 3vh;
+    font-size: 24px;
+    opacity: 0.9;
 }
